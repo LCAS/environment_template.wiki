@@ -8,7 +8,7 @@
 </details>
 
 
-<details> <summary>Environment Dataset</summary>
+<details> <summary>Environment Datasets</summary>
 
 * [Agricultural](https://github.com/LCAS/environment_template/wiki/Agricultural)
 * [Rural Roadways](https://github.com/LCAS/environment_template/wiki/Rural-Roadways)
