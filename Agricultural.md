@@ -12,7 +12,6 @@ Under Riseholme Park Farm:
 * [walled_garden](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_walled_garden)
 * [strawberry_polytunnels](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_strawberry_polytunnels)
 * [riseholme_hall_east](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_riseholme_hall_east)
-
 * [horse](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_horse)
 * [grange_32](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_grange_32)
 * [mid_19](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_mid_19)
