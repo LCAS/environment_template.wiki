@@ -61,8 +61,7 @@ Included below are the rural roadway environments. These are grouped based on as
 * [urban-usa-tx-university](https://github.com/LCAS/environment_template/tree/urban-usa-tx-university)
 * [urban-usa-wa-seattle-lake-tapps](https://github.com/LCAS/environment_template/tree/urban-usa-wa-seattle-lake-tapps)
 * [urban-usa-wa-seattle-olympia](https://github.com/LCAS/environment_template/tree/urban-usa-wa-seattle-olympia)
-
-* [ixtapa](https://github.com/Iranaphor/environment_template/tree/ixtapa)
+* [urban-mexico-ixtapa](https://github.com/Iranaphor/environment_template/tree/ixtapa)
 
 </details>
 
