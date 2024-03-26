@@ -1,4 +1,4 @@
-Included below are the rural roadway environments. These are grouped based on associated Country.
+Included below are the rural roadway environments. These are grouped based on associated continent.
 
 
 <details open> <summary>Asia</summary>
