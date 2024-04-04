@@ -3,7 +3,16 @@ Included below are the indoor environments generated. These are grouped based on
 
 ## Airport
 
-<details open> <summary>Hand-Crafted (OpenRMF)</summary>
+<details open> <summary>Hand-Crafted</summary>
+
+* [Example Simulation](https://github.com/LCAS/environment_template/tree/...)
+
+</details>
+
+
+## Office
+
+<details open> <summary>Hand-Crafted</summary>
 
 * [Example Simulation](https://github.com/LCAS/environment_template/tree/...)
 
