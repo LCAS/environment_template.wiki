@@ -33,7 +33,7 @@ Included below are the included agricultural environments. These are grouped bas
 
 <details open> <summary>Woodland</summary>
 
-* [hall_forrest](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_hall_forrest)
+* [hall_forest](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_hall_forest)
 
 </details>
 
