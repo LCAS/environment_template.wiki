@@ -1,5 +1,5 @@
 
-<details open> <summary>Overview</summary>
+<details> <summary>Overview</summary>
 
 * [Home](https://github.com/LCAS/environment_template/wiki)
 * [Template Standards](https://github.com/LCAS/environment_template/wiki/Template-Standards)
