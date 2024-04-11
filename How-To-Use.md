@@ -6,7 +6,7 @@ There are multiple manners in which the environment\_template system can be util
 
 
 ## 2. Reference through Folder 📂
-[Fodler Reference](https://github.com/LCAS/environment_template/wiki/Folder-Reference)
+[Folder Reference](https://github.com/LCAS/environment_template/wiki/Folder-Reference)
 
 
 ## 3. Direct File Download 🌐
