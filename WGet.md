@@ -1,5 +1,4 @@
-
-## WGet Direct Files 🌐
+## File Selection
 
 1. Identify the environment branch you with to access.
 
@@ -13,7 +12,9 @@
 
 6. Copy the link of the opened page, (beginning with `https://raw.githubusercontent.com`)
 
-7. Within your system, use tools such as wget to automatically pull the latest map version from this link, i.e:
+## Download
+
+Within your system, use tools such as wget to automatically pull the latest map version from this link, i.e:
 
 ```sh
 export maps_directory = '~/Downloads/maps'
