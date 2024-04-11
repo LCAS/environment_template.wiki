@@ -1,6 +1,5 @@
-## 2. Reference through Folder 📂
+## Download
 
-### Download
 #### via Git
 1. Navigate to your desired folder
 ```
@@ -14,7 +13,7 @@ git clone -b {environment_name} https://github.com/LCAS/environment_template.git
 3. Click on `Download ZIP` and save to your desired folder.
 4. Navigate to the folder and extract the zipped contents.
 
-### Access
+## Access
 
 #### via environment.sh
 ```
