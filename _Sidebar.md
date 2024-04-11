@@ -8,7 +8,7 @@
 
 </details>
 
-* [How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)
+[How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)
 
 <details open> <summary>How to Use</summary>
 
