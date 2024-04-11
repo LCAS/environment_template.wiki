@@ -9,5 +9,5 @@ There are multiple manners in which the environment\_template system can be util
 [Fodler Reference](https://github.com/LCAS/environment_template/wiki/Folder-Reference)
 
 
-## 3. WGet Direct Files 🌐
-[WGet](https://github.com/LCAS/environment_template/wiki/WGet)
+## 3. Direct File Download 🌐
+[Direct File Download](https://github.com/LCAS/environment_template/wiki/Direct-File-Download)
