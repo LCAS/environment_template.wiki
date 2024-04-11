@@ -15,7 +15,7 @@
 
 * [ROS2 Package](https://github.com/LCAS/environment_template/wiki/ROS2-Package)
 * [Folder Reference](https://github.com/LCAS/environment_template/wiki/Folder-Reference)
-* [WGet](https://github.com/LCAS/environment_template/wiki/WGet)
+* [Direct File Download](https://github.com/LCAS/environment_template/wiki/Direct-File-Download)
 
 
 </details>
