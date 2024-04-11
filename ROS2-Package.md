@@ -6,7 +6,7 @@ If used within a ROS2 workspace, the repository can be either cloned into the wo
 ```sh
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src/
-git clone -b {environment_name} https://github.com/LCAS/environment_template.git
+git clone -b {environment_name} https://github.com/LCAS/environment_template.git --single-branch --depth=1
 colcon build --merge-install --packages-select environment_template
 ```
 
