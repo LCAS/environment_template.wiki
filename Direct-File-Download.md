@@ -18,9 +18,12 @@ Within your system, use tools such as wget to automatically pull the latest map 
 
 ```sh
 export maps_directory = '~/Downloads/maps'
+
+export template_host = 'LCAS/environment_template'
 export branch_name = 'urban-usa-ca-la-shorline-aquatic-park'
 export config_filepath = 'config/topological/network_autogen.tmap2.yaml'
-wget -P maps_directory https://raw.githubusercontent.com/LCAS/environment_template/$branch/$config_filepath
+
+wget -P $maps_directory https://raw.githubusercontent.com/$template_host/$branch/$config_filepath
 ```
 
 Note:
