@@ -1,6 +1,4 @@
-## 1. Run as ROS2 Pkg 📦
-
-### Download
+## Download
 If used within a ROS2 workspace, the repository can be either cloned into the workspace or it can be installed with apt.
 
 #### GIT Clone
@@ -19,7 +17,8 @@ sudo sh -c 'echo "deb http://lcas.lincoln.ac.uk/ubuntu/main $(lsb_release -sc) m
 sudo apt-get install lcas_environments_{environment_name}
 ```
 
-### Access
+## Access
+
 The 
 It is recommended to add a direct source to the environment.sh into your ~/.bashrc file.
 
