@@ -9,19 +9,19 @@
 </details>
 
 
-
 <details open> <summary> Usage </summary>
 
 [How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)
 
 * [ROS2 Package](https://github.com/LCAS/environment_template/wiki/ROS2-Package)
-* [Directory Reference](https://github.com/LCAS/environment_template/wiki/Directory-Reference)
+* [Folder Reference](https://github.com/LCAS/environment_template/wiki/Folder-Reference)
 * [WGet](https://github.com/LCAS/environment_template/wiki/WGet)
 
 
 </details>
 
-<details open> <summary>Environment Datasets</summary>
+
+<details open> <summary>Datasets</summary>
 
 [Dataset Directory](https://github.com/LCAS/environment_template/wiki/Dataset-Directory)
 
