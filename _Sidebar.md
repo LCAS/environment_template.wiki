@@ -8,9 +8,9 @@
 
 </details>
 
-[How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)
 
-<details open> <summary>How to Use</summary>
+
+<details open> <summary>[How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)</summary>
 
 * [ROS2 Package](https://github.com/LCAS/environment_template/wiki/ROS2-Package)
 * [Directory Reference](https://github.com/LCAS/environment_template/wiki/Directory-Reference)
