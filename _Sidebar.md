@@ -10,7 +10,9 @@
 
 
 
-<details open> <summary> [How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use) </summary>
+<details open> <summary> Usage </summary>
+
+[How to Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)
 
 * [ROS2 Package](https://github.com/LCAS/environment_template/wiki/ROS2-Package)
 * [Directory Reference](https://github.com/LCAS/environment_template/wiki/Directory-Reference)
