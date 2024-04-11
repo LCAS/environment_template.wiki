@@ -17,13 +17,14 @@
 Within your system, use tools such as wget to automatically pull the latest map version from this link, i.e:
 
 ```sh
-export maps_directory = '~/Downloads/maps'
+export maps_directory='~/Downloads/maps'
 
-export template_host = 'LCAS/environment_template'
-export branch_name = 'urban-usa-ca-la-shorline-aquatic-park'
-export config_filepath = 'config/topological/network_autogen.tmap2.yaml'
+export template_host='LCAS/environment_template'
+export branch_name='urban-usa-ca-la-shorline-aquatic-park'
+export config_filepath='config/topological/network_autogen.tmap2.yaml'
 
-wget -P $maps_directory https://raw.githubusercontent.com/$template_host/$branch/$config_filepath
+export raw_link='https://raw.githubusercontent.com/$template_host/$branch/$config_filepath'
+wget -P $maps_directory $raw_link
 ```
 
 Note:
