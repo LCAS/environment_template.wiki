@@ -3,7 +3,6 @@
 
 * [Home](https://github.com/LCAS/environment_template/wiki)
 * [Template Standards](https://github.com/LCAS/environment_template/wiki/Template-Standards)
-* [How To Use](https://github.com/LCAS/environment_template/wiki/How-To-Use)
 * [Installation](https://github.com/LCAS/environment_template/wiki/Installation)
 
 </details>
