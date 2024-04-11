@@ -3,7 +3,7 @@
 #### via Git
 1. Navigate to your desired folder
 ```
-git clone -b {environment_name} https://github.com/LCAS/environment_template.git
+git clone -b {environment_name} https://github.com/LCAS/environment_template.git --single-branch --depth=1
 ```
 
 #### via ZIP
