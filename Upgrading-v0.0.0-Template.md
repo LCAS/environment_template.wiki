@@ -81,6 +81,7 @@ Branches:
 
 
 ## Template Main -> Local
+
 ```
 git checkout inst_main
 ```
@@ -117,9 +118,6 @@ git merge inst_main
 
 
 
-2. Add your template branch as a remote:
-
-`git remote add rih https://github.com/Iranaphor/riseholme_hall_rooms`
 
 3. Checkout the branch you wish to upgrade:
 
