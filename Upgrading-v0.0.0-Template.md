@@ -81,7 +81,7 @@ Branches:
 
 
 ## Template Main -> Local
-
+Checkout to the main branch on your instantiated template.
 ```
 git checkout inst_main
 ```
@@ -91,6 +91,7 @@ Branches:
 |  <inst_main> (readme)
 |  inst_env_n (readme,+maps)
 ```
+Then proceed with the merge. When a template is instantiated, it's git history begins new. This means it cannot merge directly as the two branches have different histories. Merge with the argument of `--allow-unrelated-histories` to circumvent this. This will highlight all of the changes made to main from the point of instantiation.
 ```
 git merge main --allow-unrelated-histories
 ```
@@ -101,6 +102,7 @@ git merge main --allow-unrelated-histories
 
 
 ## Template Main -> Local
+Finally, checkout to your environment's branch to merge the changes from your instantiated main into there.
 ```
 git checkout inst_env_n
 ```
@@ -117,17 +119,6 @@ git merge inst_main
 
 
 
-
-
-3. Checkout the branch you wish to upgrade:
-
-`git checkout rih0012`
-
-4. Merge the changes of the template into the environment. At the point of instantiating a template, the git history will be only an `Initial Commit`, thus the branches cannot be merged directly. On merging them, all history of main will be copied into your instantiated template. To allow merging, the argument of `--allow-unrelated-histories` must be used:
-
-`git merge main --allow-unrelated-histories`
-
-5. This will highlight all of the changes made to main from the point of instantiation. Add the changes, commit and push back to your repository.
 
 
 
