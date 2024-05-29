@@ -16,6 +16,7 @@
 * [Folder Reference](https://github.com/LCAS/environment_template/wiki/Folder-Reference)
 * [Direct File Download](https://github.com/LCAS/environment_template/wiki/Direct-File-Download)
 
+[Upgrading Environment Version](https://github.com/LCAS/environment_template/wiki/Upgrading-Environment-Version)
 
 </details>
 
