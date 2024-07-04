@@ -10,7 +10,7 @@ git clone -b {environment_name} https://github.com/LCAS/environment_template.git
 colcon build --merge-install --packages-select environment_template
 ```
 
-#### APT install
+#### APT install (in progress)
 
 ```sh
 sudo sh -c 'echo "deb http://lcas.lincoln.ac.uk/ubuntu/main $(lsb_release -sc) main" > /etc/apt/sources.list.d/lcas-latest.list'
