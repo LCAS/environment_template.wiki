@@ -19,17 +19,26 @@ sudo apt-get install lcas_environments_{environment_name}
 
 ## Access
 
-The 
-It is recommended to add a direct source to the environment.sh into your ~/.bashrc file.
+It is recommended to add a direct source to the `environment.sh` into your `~/.bashrc` file.
 
-The files can then be accessed either through sourcing the environment.sh file, or
+The files can then be accessed either through sourcing the `environment.sh` file, or
 
-#### 1.b.i. 
 ```
 source environment.sh
 ```
 
-#### 1.b.ii. 
+#### ROS2
+If installed as a ROS2 package, the `environment.sh` file can be accessed as follows:
+
+```bash
+# Export Configuration Files
+PKG_LIST=$(ros2 pkg list)
+SEARCH="environment_template"
+if [[ "$PKG_LIST" == *"$SEARCH"* ]]; then
+    ROS_ENV_TEMPLATE=$(ros2 pkg prefix environment_template)/share/environment_template
+    [ -f $ROS_ENV_TEMPLATE/config/environment.sh ] && source $ROS_ENV_TEMPLATE/config/environment.sh
+fi
 ```
-ros2 pkg --prefix share reference
-```
+
+
+
