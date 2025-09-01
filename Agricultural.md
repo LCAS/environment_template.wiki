@@ -22,6 +22,7 @@ Included below are the included agricultural environments. These are grouped bas
 
 <details open> <summary>Grower Plots</summary>
 
+* [vineyard](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_vineyard)
 * [walled_garden](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_walled_garden)
 * [strawberry_polytunnels](https://github.com/LCAS/environment_template/tree/riseholme_park_farm_strawberry_polytunnels)
 
