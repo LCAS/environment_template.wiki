@@ -1,21 +1,21 @@
-Included below are the included agricultural environments. These are grouped based on the type of environment.
+Included below are the included environments used for teaching. These are grouped based on the type of environment.
 
+## Teaching Environments:
 
-## Riseholme Park Farm:
+<details open> <summary>Agriculture</summary>
 
-<details open> <summary>Horticulture</summary>
-
-* [40_acre](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_40_acre)
-* [grange_32](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_grange_32)
-* [mid_19](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_mid_19)
-* [near_19](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_near_19)
+* [agri-weed-detection](https://github.com/LCAS/environment_template/tree/agri-lcas-simulation-weed-detection)
 
 </details>
 
-<details open> <summary>Pastures</summary>
+<details open> <summary>Urban</summary>
 
-* [bullock_close](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_bullock_close)
-* [fruit_field_7](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_fruit_field_7)
-* [horse](https://github.com/LCAS/riseholme_park_farm_environments/tree/riseholme_park_farm_horse)
+* [agilex-limo-track](https://github.com/LCAS/environment_template/tree/indoor-agilex-limo-track)
+
+</details>
+
+<details open> <summary>Indoor</summary>
+
+* [indoor-pipe-search](https://github.com/LCAS/environment_template/tree/indoor-pipe-search)
 
 </details>
