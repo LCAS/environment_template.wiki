@@ -6,9 +6,10 @@ The migration strategy differs slightly depending on how you instantiated your e
 
 # Instantiated as Template
 * [Upgrading from v0.0.0 (/unversioned)](https://github.com/LCAS/environment_template/wiki/Upgrading-v0.0.0-Template)
+* [Upgrading to Version: v1.0.2](https://github.com/LCAS/environment_template/wiki/Upgrading-to-Version:-v1.0.2)
 
 # Branch on Fork
-* [Upgrading to Version: v1.0.2](https://github.com/LCAS/environment_template/wiki/Upgrading-to-Version:-v1.0.2)
+* []()
 
 # Non-Git Repository
 * []()
