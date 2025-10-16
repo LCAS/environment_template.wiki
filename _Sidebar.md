@@ -26,7 +26,8 @@
 [Dataset Directory](https://github.com/LCAS/environment_template/wiki/Dataset-Directory)
 
 * [Agricultural](https://github.com/LCAS/environment_template/wiki/Agricultural)
-* [Urban](https://github.com/LCAS/environment_template/wiki/Urban)
 * [Indoor](https://github.com/LCAS/environment_template/wiki/Indoor)
+* [Teaching](https://github.com/LCAS/environment_template/wiki/Teaching)
+* [Urban](https://github.com/LCAS/environment_template/wiki/Urban)
 
 </details>
