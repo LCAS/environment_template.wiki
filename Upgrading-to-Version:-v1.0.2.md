@@ -1,5 +1,9 @@
-# Upgrading to Version: v1.0.2
+TLDR:
+```sh
+git merge v1.0.2 --allow-unrelated-histories -X theirs
+```
 
+# Instructions
 This is a simple process. To keep the process simple, it is advised to upgrade your system in as freshly cloned workspace. In our example we will be upgrading the `LCAS/riseholme_park_farm_environments` branch named `riseholme_park_farm_walled_garden`. Substitute these for your own details.
 
 ## 1. Create your fresh workspace:
