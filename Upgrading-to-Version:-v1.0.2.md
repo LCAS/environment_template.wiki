@@ -1,6 +1,6 @@
 TLDR:
 ```sh
-git merge v1.0.2 --allow-unrelated-histories -X theirs
+git merge origin/v1.0.2 --allow-unrelated-histories -X theirs
 ```
 
 # Instructions
